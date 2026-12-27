@@ -15,9 +15,8 @@
     "IsTestingExclusive": false,
     "DownloadCount": 0,
     "LastUpdate": 1798290000,
-    "DownloadLinkInstall": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip",
-    "DownloadLinkUpdate": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip",
-    "DownloadLinkTesting": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/Forma.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/Forma.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/Forma.zip"
   }
 ]
-
