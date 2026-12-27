@@ -1,0 +1,23 @@
+﻿[
+  {
+    "Author": "Coasted-create 及 contributors（原作者）· 简体中文汉化",
+    "Name": "Forma（简体中文）",
+    "InternalName": "Forma",
+    "AssemblyVersion": "3.7.1.2",
+    "Punchline": "在游戏里实时捏脸/调身形的编辑器（简体中文汉化，需 Customize+）",
+    "Description": "Forma 的简体中文汉化版，基于 Coasted-create/Forma（Apache-2.0）。在模型上用控制点/滑块实时调整自己的角色，图层分层、参考图比对、预设等。原作者：Coasted-create 及 contributors。汉化修改：Lang/zh.json 与 Loc.cs。原仓库：https://github.com/Coasted-create/Forma",
+    "RepoUrl": "https://github.com/Shiyuan-Luo/Forma-zh",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": ["customize+", "character", "sculpt", "layers", "presets", "chinese"],
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798290000,
+    "DownloadLinkInstall": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip",
+    "DownloadLinkUpdate": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip",
+    "DownloadLinkTesting": "https://github.com/Shiyuan-Luo/Forma-zh/releases/download/v3.7.1.2/Forma.zip"
+  }
+]
+
