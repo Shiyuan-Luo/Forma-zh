@@ -18,7 +18,7 @@
 ## 安装
 
 1. Dalamud：`/xlsettings` → Experimental → **Custom Plugin Repositories**
-2. 添加：`https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/repo.json`
+2. 添加：`https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/repo-v2.json`（旧的 `repo.json` 地址同样可用；若列表刷新不到新版本，可换用这个地址绕开 15 分钟缓存）
 3. `/xlplugins` 搜 Forma：会同时看到官方 **Forma** 和 **Forma（简体中文）**，安装后者
 4. 游戏内输入 `/formazh`；设置里语言选「简体中文」或「跟随 Dalamud」
 
