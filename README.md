@@ -6,8 +6,9 @@
 ## 修改内容（相对于上游 3.7.1.1）
 
 - `Lang/zh.json`：1540 条 UI 文案的简体中文翻译（key 为英文原文）；按 FFXIV 国服惯用译名与 Customize+ CN 术语统一校对，骨骼名使用 Customize+ CN 的 273 项中文对照，`Smart Sculpting` 等硬编码文案也已纳入本地化
+- 修正相机与身体工作室视角按钮 `Back` 的中文译文：“返回” → “后面”
 - `src/Loc.cs`：`Languages` 增加 `("zh", "简体中文")`，设置里可选「简体中文」；`auto`（跟随 Dalamud）在中文客户端自动变为中文
-- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.2.3；可以和官方 Forma 同时显示在插件列表里
+- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.2.4；可以和官方 Forma 同时显示在插件列表里
 - zip 内文件按 Dalamud 要求随身份命名为 `FormaZh.dll`、`FormaZh.json`、`FormaZh.deps.json`（上游为 `Forma.*`）
 - `src/Theme.cs`：标题/小节使用默认字体作为中文回退（游戏 TrumpGothic 标题字体没有中文字形，会显示为 `?`）
 - `src/Integration/LiveEditorEnvironment.cs`：同时接受上游新版和 DalamudCN 15.0.4.3（FFXIVClientStructs 7.58.1.9794）的兼容性校验值，仍保留 `ffxivgame.ver` 校验；解决 CN 客户端红字提示、开始按钮无法点击
