@@ -7,8 +7,9 @@
 
 - 新增 `Lang/zh.json`：1522 条 UI 文案的简体中文翻译（key 为英文原文）
 - `src/Loc.cs`：`Languages` 增加 `("zh", "简体中文")`，设置里可选「简体中文」；`auto`（跟随 Dalamud）在中文客户端自动变为中文
-- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.1.4；可以和官方 Forma 同时显示在插件列表里
+- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.1.5；可以和官方 Forma 同时显示在插件列表里
 - zip 内文件按 Dalamud 要求随身份命名为 `FormaZh.dll`、`FormaZh.json`、`FormaZh.deps.json`（上游为 `Forma.*`）
+- `src/Theme.cs`：标题/小节使用默认字体作为中文回退（游戏 TrumpGothic 标题字体没有中文字形，会显示为 `?`）
 - 命令：`/forma` → `/formazh`；界面里的命令提示同步改为 `/formazh reset` / `/formazh stop`
 - `Forma.json` / `repo.json`：注明原作者、Apache-2.0 与汉化修改，链接指向本仓库
 - 其余代码未改动
