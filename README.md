@@ -7,11 +7,12 @@
 
 - `Lang/zh.json`：1523 条 UI 文案的简体中文翻译（key 为英文原文）；按 FFXIV 国服惯用译名与 Customize+ CN 术语统一校对，骨骼名使用 Customize+ CN 的 273 项中文对照，`Smart Sculpting` 等硬编码文案也已纳入本地化
 - `src/Loc.cs`：`Languages` 增加 `("zh", "简体中文")`，设置里可选「简体中文」；`auto`（跟随 Dalamud）在中文客户端自动变为中文
-- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.1.8；可以和官方 Forma 同时显示在插件列表里
+- 插件身份：`InternalName` 改为 `FormaZh`，名称改为 `Forma（简体中文）`，版本号 3.7.1.9；可以和官方 Forma 同时显示在插件列表里
 - zip 内文件按 Dalamud 要求随身份命名为 `FormaZh.dll`、`FormaZh.json`、`FormaZh.deps.json`（上游为 `Forma.*`）
 - `src/Theme.cs`：标题/小节使用默认字体作为中文回退（游戏 TrumpGothic 标题字体没有中文字形，会显示为 `?`）
 - `src/Integration/LiveEditorEnvironment.cs`：同时接受上游新版和 DalamudCN 15.0.4.3（FFXIVClientStructs 7.58.1.9794）的兼容性校验值，仍保留 `ffxivgame.ver` 校验；解决 CN 客户端红字提示、开始按钮无法点击
 - `src/Integration/ProfileObserver.cs`：同时接受官方 Customize+ 2.2.1.3 与 CN 中文版 2.2.1.3-cn（MeowZWR/CustomizePlus-CN）的程序集校验值；已核对 Forma 反射依赖的字段/方法一致
+- `src/Plugin.cs`：GPose 时优先走原本的严格校验；若严格校验失败，回退为对象表 201 的 `IPlayerCharacter` 并写入诊断日志（用于 Brio/Ktisis/CN 客户端环境下 GPose 副本无法识别的情况）
 - 命令：`/forma` → `/formazh`；界面里的命令提示同步改为 `/formazh reset` / `/formazh stop`
 - `FormaZh.json` / `repo.json`：注明原作者、Apache-2.0 与汉化修改，链接指向本仓库
 - `src/UI/InspectorPanel.cs`：`Smart Sculpting` 改为走 `Loc.T`，不再硬编码英文
